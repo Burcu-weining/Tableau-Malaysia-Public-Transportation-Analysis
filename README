@@ -1,0 +1,50 @@
+Public Transportation in Malaysia — Tableau Dashboard
+An interactive Tableau data visualization project exploring public transportation usage in Malaysia, with a focus on rail and bus ridership, differences between rail services, and changing passenger trends over time.
+
+https://public.tableau.com/app/profile/wei.ning.tu/viz/PublicTransportationinMalaysia_17764425925600/Dashboard1?publish=yes  
+
+Explore the dashboard on Tableau Public
+Project Overview
+This project explores how public transportation usage varies across modes and services in Malaysia. It begins with a broader international passenger-transport comparison before focusing on Malaysian rail and bus usage, rail ridership by service, and changes in passenger numbers over time.
+
+The dashboard is presented as a visual story using multiple linked charts and explanatory annotations.
+Questions Explored
+- How does the use of rail compare with bus transportation in Malaysia?
+- Which rail lines account for the greatest passenger volumes?
+- How have rail passenger counts changed between 2021 and 2025?
+- Is rail ridership concentrated in a few major services or spread evenly across lines?
+- How do transport patterns compare across selected countries?
+Dashboard Features
+- Mode comparison: Rail versus bus ridership and rail share.
+- Service-level analysis: Comparisons of Malaysian rail lines, including Kelana Jaya Line and MRT Kajang Line.
+- Trend analysis: Changes in ridership across years and periods.
+- Growth comparison: A dumbbell chart comparing rail passenger counts in 2021 and 2025.
+- Concentration analysis: A Pareto chart showing the cumulative share of passenger traffic across services.
+- International context: Comparison of passenger-distance measures across selected countries.
+Tools and Techniques
+- Tableau: Interactive dashboard creation, calculated fields, filters and visual storytelling.
+- Data preparation: Working with transport datasets in different formats and structures.
+- Data visualization: Time-series comparisons, dot plots, dumbbell charts and Pareto analysis.
+- Analytical calculations: Growth index, rail share and cumulative contribution calculations.
+Main Observations
+The dashboard explores the prominent role of rail in Malaysia's public transportation usage and shows that ridership is not evenly distributed among services. The visual analysis highlights the importance of major urban rail lines, including Kelana Jaya Line and MRT Kajang Line, as well as differences in growth between 2021 and 2025.
+
+These observations are descriptive findings from the datasets visualized in the workbook; they should not be interpreted as evidence of causation.
+Data Sources
+The workbook references publicly available transport datasets from:
+- Malaysia Open Data — Public Transport Ridership
+- Malaysia Open Data — KTMB Daily Ridership
+- Malaysia Ministry of Transport — Rail Transport Statistics
+- OECD Data Explorer
+Dataset coverage and units differ across sources; comparisons should be interpreted within the relevant definitions and time periods.
+Open the Workbook
+1. Download Public Transportation in Malaysia.twbx from this repository.
+2. Open it with Tableau Desktop or Tableau Public Desktop.
+3. Select Dashboard 1 to explore the visualizations.
+Alternatively, use the live Tableau Public link above to view the interactive dashboard without installing Tableau.
+Project Skills Demonstrated
+Data visualization · Tableau · Data preparation · Exploratory data analysis · Trend analysis · Dashboard design · Data storytelling
+Author
+Tu Wei Ning
+Computer Science Undergraduate — Monash University Malaysia
+GitHub Profile
